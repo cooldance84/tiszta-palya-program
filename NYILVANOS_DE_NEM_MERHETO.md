@@ -291,6 +291,27 @@ A [7. pont](#7-egy-módszertani-tanulság-amit-érdemes-megosztani) már rögzí
 
 **Hogy a saját gyakorlatunkat is ehhez mérjük:** a tizenkettedik klubnál, ahol a honlapon beszámolót nem találtunk, a vizsgálatot böngésző-azonosítóval megismételtük, és a megállapításunkban tételesen felsoroltuk, mit nem tudunk kizárni. **Szabálytalanságot nem állítunk** — azt a licencadó vizsgálja, nem ez a kutatás.
 
+## 14. A 21. § új címe mögött nincs új közzétételi kötelezettség
+
+A hatályos Klublicenc Szabályzatban (2026/27, ELN-114/2025) a 21. § címe megváltozott: a „Labdarúgás társadalmi felelősségvállalási kritériumok” helyett „Társadalmi és környezeti fenntarthatósági kritériumok” lett. Megnéztük, hogy a változás érinti-e a [4. pontban](#4-mit-lehet-ebből-kiszámítani) „nem” besorolású **közösségi programok** mutatót (`P4_M03`).
+
+| | 2024/25 | 2026/27 |
+|---|---|---|
+| Tematikus területek | egyenlőség és befogadás, antirasszizmus, gyermekvédelem, labdarúgás mindenki számára, környezetvédelem | **ugyanaz az öt** |
+| Öt külön politika (R.01–R.05) | minden licencszinten kötelező („A” fokozat) | **csak NB II-n** kötelező; UEFA/NB I, NB I és UEFA női szinten nem alkalmazandó |
+| Stratégia | a paragrafus bevezető szövegében, minden licencesre | **új, önálló kritérium (R.06)**, „A” fokozat UEFA/NB I, NB I és UEFA női szinten; NB II-n nem alkalmazandó |
+| Kapcsolódó keret | UEFA Labdarúgás Fenntarthatósági Stratégia 2030 | ugyanaz |
+
+**Új terület nem került be.** Nincs benne irányítási elem, kibocsátásmérés, fenntarthatósági jelentés vagy közzétételi kötelezettség. Az új cím az UEFA 2030-as stratégiájának szóhasználatát követi.
+
+**A változás szerkezeti.** NB I-en az öt külön politika helyett egyetlen, mind az öt területet lefedő stratégia a kritérium. NB II-n fordítva: az öt politika maradt, a stratégia nem kötelező. Hogy ez szigorítás vagy enyhítés, a szövegből nem dönthető el, ezért nem minősítjük.
+
+**A mutató besorolása nem változik.** A 21. § politikát és stratégiát ír elő, nem eseménynaplót, programszámot vagy résztvevőszámot. A közösségi programok adata tehát a licenceljárásban sem keletkezik. Az [adatmodell](ADATMODELL.md) `hozzaferesi_ut` mezőjében a `P4_M03` értéke ezért továbbra is `uj_klubnyilvantartas`: a klubnak olyan nyilvántartást kellene vezetnie, amilyet ma egyik szabály sem kér.
+
+**Amit nem néztünk meg:** hogy a licenceljárás dokumentációs útmutatói vagy az UEFA irányelvei kérnek-e a stratégiához mérőszámot vagy éves beszámolót. Ha igen, a mutató egy része `licencadat_publikalas` besorolásba kerülhet. Ez a szabályzat szövegéből nem derül ki.
+
+Források: [`SRC_MLSZ_KLSZ_2024_25`](FORRASJEGYZEK.md) és [`SRC_MLSZ_KLSZ_2026_27`](FORRASJEGYZEK.md), a 21. § mindkét kiadásban.
+
 ## Korlátok
 
 Négy klub részletes feldolgozása és tizenkét klub közzétételi felmérése nem reprezentatív minta, és a közzétételi gyakorlat klubonként és évente változhat. A felmérés a közzétételi oldal meglétét vizsgálta, nem minden dokumentum tartalmát.

@@ -6,6 +6,10 @@ A formátum a Keep a Changelog elveit követi. A projekt jelenleg előzetes, kon
 
 - A 0.9.3-as esettanulmány előkészítése, klubadatok gyűjtése és a szakmai visszajelzések feldolgozása.
 
+### 2026-11-29 – A Klublicenc Szabályzat 21. §-a
+
+- A [„Nyilvános, de nem mérhető”](NYILVANOS_DE_NEM_MERHETO.md) lap új 14. pontja összeveti a 21. § 2024/25-ös és 2026/27-es szövegét. Az új cím („Társadalmi és környezeti fenntarthatósági kritériumok”) mögé nem került új terület vagy közzétételi kötelezettség; NB I-en az öt külön politika helyett egy stratégia (R.06) a kritérium. A közösségi programok mutató (`P4_M03`) besorolása nem változik.
+
 ### 2026-11-24 – Közzétételi javaslat a Klublicenc Szabályzathoz
 
 - **[Új lap](KOZZETETELI_JAVASLAT.md): két mondat a Klublicenc Szabályzatban.** Konzultációs javaslat az MLSZ klublicenc-szervezetének és szakmai véleményezőknek.

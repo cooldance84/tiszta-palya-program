@@ -1,5 +1,13 @@
 # Döntési napló
 
+## 2026-11-29 – A 21. § összevetése nyilvános
+
+**Döntés.** A 21. § két kiadásának összevetése a „Nyilvános, de nem mérhető” lap 14. pontjaként nyilvános.
+
+**Indoklás.** A megállapítás csak szabályzatszövegen alapul, klubadatot nem tartalmaz. A címváltozás alapján könnyű volna azt feltételezni, hogy a szabályzat új fenntarthatósági közzétételt ír elő; a szöveg ezt nem támasztja alá, és ezt érdemes rögzíteni, mielőtt bárki erre építene.
+
+**Amit nem teszünk:** a változást nem minősítjük szigorításnak vagy enyhítésnek.
+
 ## 2026-11-24 – A közzétételi javaslat nyilvános
 
 **Döntés: a Klublicenc Szabályzathoz írt közzétételi javaslat nyilvánosságra kerül, és ugyanezt a szöveget küldjük meg az MLSZ klublicenc-szervezetének.**
