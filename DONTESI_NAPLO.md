@@ -1,5 +1,13 @@
 # Döntési napló
 
+## 2026-12-03 – Az ÁSZ-elemzések nyilvános forrásként
+
+**Döntés.** Az Állami Számvevőszék két sportfinanszírozási elemzése bekerül a forrásjegyzékbe, és a mátrix négy sora hivatkozik rájuk.
+
+**Indoklás.** A mátrix 13. sora eddig azzal a hiánnyal szerepelt, hogy nincs jogszabályi és adatforrás-csomag a TAO-hoz. Az ÁSZ elemzése ezt részben pótolja, és egy olyan közzétételi kötelezettséget is leír, amely a program alapállításához tartozik: a TAO-hoz kötött adat nyilvános, de nem mindenhol teljesül, és nincs egységes nyilvántartás.
+
+**Amit nem teszünk:** az ÁSZ egyedi, szervezetekről szóló jelentéseit és az ellenőrzött szervezetek névsorát nem vesszük át. A program szabálytalanságot nem állít; a megállapításokat az ÁSZ szóhasználatával, klubnév nélkül közöljük.
+
 ## 2026-11-29 – A 21. § összevetése nyilvános
 
 **Döntés.** A 21. § két kiadásának összevetése a „Nyilvános, de nem mérhető” lap 14. pontjaként nyilvános.

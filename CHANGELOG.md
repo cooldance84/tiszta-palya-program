@@ -6,6 +6,11 @@ A formátum a Keep a Changelog elveit követi. A projekt jelenleg előzetes, kon
 
 - A 0.9.3-as esettanulmány előkészítése, klubadatok gyűjtése és a szakmai visszajelzések feldolgozása.
 
+### 2026-12-03 – Az Állami Számvevőszék két elemzése a forrásjegyzékben
+
+- **Két új elsődleges forrás:** az ÁSZ elemzése a látvány-csapatsportok TAO-támogatásáról (2026) és a „Közpénzek a kezdőkörben” című elemzés a sportszervezetek ellenőrzési tapasztalatairól (2026). A [forrásjegyzék](FORRASJEGYZEK.md) 65 dokumentumra bővült.
+- **[Állítás–forrás mátrix](ALLITAS_FORRAS_MATRIX.md):** a 13. (TAO) és 14. (állami támogatás) sor hivatalos forrással egészült ki; a státuszuk nem változott. Két új sor: az 51. a TAO-támogatáshoz kötött közzétételi kötelezettségről, az 52. a sportcélú támogatások egységes nyilvántartásának hiányáról.
+
 ### 2026-11-29 – A Klublicenc Szabályzat 21. §-a
 
 - A [„Nyilvános, de nem mérhető”](NYILVANOS_DE_NEM_MERHETO.md) lap új 14. pontja összeveti a 21. § 2024/25-ös és 2026/27-es szövegét. Az új cím („Társadalmi és környezeti fenntarthatósági kritériumok”) mögé nem került új terület vagy közzétételi kötelezettség; NB I-en az öt külön politika helyett egy stratégia (R.06) a kritérium. A közösségi programok mutató (`P4_M03`) besorolása nem változik.

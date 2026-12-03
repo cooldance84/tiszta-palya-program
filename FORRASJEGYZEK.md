@@ -17,7 +17,7 @@ Két korlát. A lenyomat az adott fájl azonosságát igazolja, **nem hiteles id
 
 ## A jegyzék
 
-A jegyzék **63 dokumentumot** tartalmaz. Ebből **55-höz tartozik megőrzött példány és SHA-256 lenyomat**; nyolc katalógussorhoz nem tartozik letöltött fájl (általános hivatkozási cím, portál vagy gyűjtőoldal) — ezeknél a lenyomat helyén `–` áll.
+A jegyzék **65 dokumentumot** tartalmaz. Ebből **57-hez tartozik megőrzött példány és SHA-256 lenyomat**; nyolc katalógussorhoz nem tartozik letöltött fájl (általános hivatkozási cím, portál vagy gyűjtőoldal) — ezeknél a lenyomat helyén `–` áll.
 
 A lenyomat a **letöltött fájl** azonosságát igazolja. Ha a közzétételi helyen a dokumentum később megváltozik, a lenyomat eltér — ez jelzés, nem hiba.
 
@@ -142,6 +142,15 @@ A lenyomat a **letöltött fájl** azonosságát igazolja. Ha a közzétételi h
 | `SRC_NYIREGYHAZA_KFT_2023_KIEGMELL` | [Nyiregyhaza Spartacus Football Club Kft. 2023. evi kiegeszito melleklet](https://www.nyiregyhazaspartacus.hu/tao/Kiegeszito melleklet 2023.pdf) | 2024-02-01 | 2026-10-01 | `f433608a55c5c874d92be1ad6e7560b657ed9ddebd279772b976c0237cb965d3` |
 | `SRC_NYIREGYHAZA_KFT_2024_BESZAMOLO` | [Nyiregyhaza Spartacus Football Club Kft. 2024. evi eves beszamolo](https://www.nyiregyhazaspartacus.hu/tao/Eves_beszamolo 2024.pdf) | 2025-02-26 | 2026-10-01 | `978943c0d60ac832c1f108f8e2050ece9959c6e0547a861f279a139ef62a91a1` |
 
+### Állami Számvevőszék
+
+| Azonosító | Dokumentum | Keltezés | Letöltés | SHA-256 |
+|---|---|---|---|---|
+| `SRC_ASZ_E2349_KOZPENZEK_KEZDOKORBEN_2026` | [ÁSZ-elemzés: Közpénzek a kezdőkörben – a támogatásban részesülő sportszövetségek, sportegyesületek és sportvállalkozások ellenőrzési tapasztalatairól](https://www.asz.hu/dokumentumok/E2349_Kozpenzek_a_kezdokorben_Elemzes.pdf) | 2026-05-04 | 2026-12-03 | `caaa3b02bbd3feee5163c1f2dde2aefe7e68421ab893af549ab678791cfe0b56` |
+| `SRC_ASZ_E2382_LATVANYCSAPATSPORT_TAO_2026` | [ÁSZ-elemzés: a látvány-csapatsportágak esetében felhasznált támogatások és finanszírozási kérdéseik (EL-4459/001/2026)](https://www.asz.hu/dokumentumok/E2382_Felhaszn_TAO_tam_fin_kerdesei.pdf) | 2026-09-02 | 2026-12-03 | `33a9f3a8861de978e226fee8a84ff30dc107e4cbf5fcf97cbd693e72249f7ec5` |
+
+A keltezés mindkét elemzésnél a közzétételi szerver által jelzett módosítási dátum; a dokumentumok maguk csak az évet adják meg.
+
 ### Egyéb
 
 | Azonosító | Dokumentum | Keltezés | Letöltés | SHA-256 |
@@ -157,17 +166,18 @@ Ez azt jelenti, hogy ezeknek a forrásoknak az azonossága **nem a mi állítás
 
 A 23. forráshoz (`SRC_MTK_ZRT_2024_AUDIT`, MTK 2024-es könyvvizsgálói jelentés) nincs mentés, és nem is készíthető: az Internet Archive **jelenleg nem archiválja ezt a webhelyet**. Ez szolgáltatói korlát, nem a dokumentum hiánya.
 
-**A 2026. szeptember 29. után felvett további 40 forráshoz archív mentést még nem készítettünk.** Ezeknél a visszakövethetőség ma a közzétételi helyre és a lenyomatra épül, független harmadik fél példányára nem. Ez hátralévő munka, és addig ezek a források **kevesebbet érnek** visszakövethetőség szempontjából, mint az első 23.
+**A 2026. szeptember 29. után felvett további 42 forráshoz archív mentést még nem készítettünk.** Ezeknél a visszakövethetőség ma a közzétételi helyre és a lenyomatra épül, független harmadik fél példányára nem. Ez hátralévő munka, és addig ezek a források **kevesebbet érnek** visszakövethetőség szempontjából, mint az első 23.
 
 A lenyomat és a webarchívum két külön funkció: a lenyomat a **fájl azonosságát** igazolja, az archívum azt, hogy a fájl egy adott időpontban az adott címen **elérhető volt**.
 
 ## Miből mi készült?
 
-A 63 dokumentum megoszlása:
+A 65 dokumentum megoszlása:
 
 - **6 MLSZ-szabályzat** — a Klublicenc Szabályzat két kiadása, a Férfi Produktivitási Szabályzat, az Iratbetekintési Szabályzat és hivatkozási címek. Ezekre épül a közzétételi szabványról szóló megállapítás.
 - **55 klubdokumentum** — tizenegy NB I-es klub éves beszámolói, kiegészítő mellékletei, könyvvizsgálói és üzleti jelentései, egy részüknél több évre.
 - **2 egyéb** — a felcsúti utánpótlás-alapítvány szervezeti körét, illetve az MTK 2022/23-as bajnoki besorolását dokumentáló forrás.
+- **2 ÁSZ-elemzés** — a látvány-csapatsportok TAO-támogatásáról és a sportszervezetek ellenőrzési tapasztalatairól. Ezekre épül a mátrix 13., 14., 51. és 52. sora.
 
 A dokumentumszám a feldolgozás **terjedelmét** jelzi, nem a modell bizonyítottságát. A klubonkénti feldolgozás mélysége erősen eltér: a korábban feldolgozott klubokról több év és több mutató van betöltve, a később hozzávettekről kevesebb.
 
