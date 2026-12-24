@@ -1,5 +1,13 @@
 # Döntési napló
 
+## 2026-12-24 – Archív mentés csak lenyomat-egyezéssel számít
+
+**Döntés.** Egy webarchív mentést akkor számolunk ellenőrzöttnek, ha az archívumból visszatöltött fájl lenyomata bájtra egyezik a megőrzött példányéval. A sikeres mentés visszajelzése önmagában nem elég.
+
+**Indoklás.** Az archív példány azt igazolja, hogy a fájl azonossága nem a mi állításunkon nyugszik. Ezt csak az összevetett tartalom támasztja alá.
+
+**Amit nem teszünk:** ha egy webhely nem menthető, abból nem következtetünk a közzétevő szándékára.
+
 ## 2026-12-03 – Az ÁSZ-elemzések nyilvános forrásként
 
 **Döntés.** Az Állami Számvevőszék két sportfinanszírozási elemzése bekerül a forrásjegyzékbe, és a mátrix négy sora hivatkozik rájuk.

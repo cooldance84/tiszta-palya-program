@@ -6,6 +6,11 @@ A formátum a Keep a Changelog elveit követi. A projekt jelenleg előzetes, kon
 
 - A 0.9.3-as esettanulmány előkészítése, klubadatok gyűjtése és a szakmai visszajelzések feldolgozása.
 
+### 2026-12-24 – Független archív példány a későbbi forrásokhoz
+
+- **30 új, ellenőrzött Internet Archive-mentés.** Az 57 lenyomattal rögzített forrásból 52-höz van bájtra azonos, független archív példány. A hiányzó 5 dokumentum közzétételi webhelyét az archívum nem tudja menteni. A [forrásjegyzék](FORRASJEGYZEK.md), a README és a [mátrix](ALLITAS_FORRAS_MATRIX.md) 36. és 50. sora ennek megfelelően frissült.
+- **Javítva: két hibás hivatkozás.** A Nyíregyháza két dokumentumának címe a forrásjegyzékben ékezetek nélkül szerepelt, ezért nem nyílt meg. A dokumentumok a klub oldalán elérhetők, és egyeznek a rögzített lenyomattal. A hiba a miénk volt.
+
 ### 2026-12-03 – Az Állami Számvevőszék két elemzése a forrásjegyzékben
 
 - **Két új elsődleges forrás:** az ÁSZ elemzése a látvány-csapatsportok TAO-támogatásáról (2026) és a „Közpénzek a kezdőkörben” című elemzés a sportszervezetek ellenőrzési tapasztalatairól (2026). A [forrásjegyzék](FORRASJEGYZEK.md) 65 dokumentumra bővült.

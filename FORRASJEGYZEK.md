@@ -139,8 +139,8 @@ A lenyomat a **letöltött fájl** azonosságát igazolja. Ha a közzétételi h
 
 | Azonosító | Dokumentum | Keltezés | Letöltés | SHA-256 |
 |---|---|---|---|---|
-| `SRC_NYIREGYHAZA_KFT_2023_KIEGMELL` | [Nyiregyhaza Spartacus Football Club Kft. 2023. evi kiegeszito melleklet](https://www.nyiregyhazaspartacus.hu/tao/Kiegeszito melleklet 2023.pdf) | 2024-02-01 | 2026-10-01 | `f433608a55c5c874d92be1ad6e7560b657ed9ddebd279772b976c0237cb965d3` |
-| `SRC_NYIREGYHAZA_KFT_2024_BESZAMOLO` | [Nyiregyhaza Spartacus Football Club Kft. 2024. evi eves beszamolo](https://www.nyiregyhazaspartacus.hu/tao/Eves_beszamolo 2024.pdf) | 2025-02-26 | 2026-10-01 | `978943c0d60ac832c1f108f8e2050ece9959c6e0547a861f279a139ef62a91a1` |
+| `SRC_NYIREGYHAZA_KFT_2023_KIEGMELL` | [Nyiregyhaza Spartacus Football Club Kft. 2023. evi kiegeszito melleklet](https://www.nyiregyhazaspartacus.hu/tao/Kieg%C3%A9sz%C3%ADt%C5%91%20mell%C3%A9klet%202023.pdf) | 2024-02-01 | 2026-10-01 | `f433608a55c5c874d92be1ad6e7560b657ed9ddebd279772b976c0237cb965d3` |
+| `SRC_NYIREGYHAZA_KFT_2024_BESZAMOLO` | [Nyiregyhaza Spartacus Football Club Kft. 2024. evi eves beszamolo](https://www.nyiregyhazaspartacus.hu/tao/%C3%89ves_besz%C3%A1mol%C3%B3%202024.pdf) | 2025-02-26 | 2026-10-01 | `978943c0d60ac832c1f108f8e2050ece9959c6e0547a861f279a139ef62a91a1` |
 
 ### Állami Számvevőszék
 
@@ -166,7 +166,9 @@ Ez azt jelenti, hogy ezeknek a forrásoknak az azonossága **nem a mi állítás
 
 A 23. forráshoz (`SRC_MTK_ZRT_2024_AUDIT`, MTK 2024-es könyvvizsgálói jelentés) nincs mentés, és nem is készíthető: az Internet Archive **jelenleg nem archiválja ezt a webhelyet**. Ez szolgáltatói korlát, nem a dokumentum hiánya.
 
-**A 2026. szeptember 29. után felvett további 42 forráshoz archív mentést még nem készítettünk.** Ezeknél a visszakövethetőség ma a közzétételi helyre és a lenyomatra épül, független harmadik fél példányára nem. Ez hátralévő munka, és addig ezek a források **kevesebbet érnek** visszakövethetőség szempontjából, mint az első 23.
+**A 2026. szeptember 29. után felvett további 42 forrásból 34-hez van megőrzött példány és lenyomat. Ezek közül 30-hoz 2026 decemberében Internet Archive-mentést készítettünk, és mind a 30 archivált példány bájtra azonos a lenyomattal.** Így az 57 lenyomattal rögzített forrásból 52-höz van független, ellenőrzött archív példány. A mentések a jegyzékben szereplő címmel kereshetők a [Wayback Machine](https://web.archive.org/) felületén; a három Újpest-dokumentumé a Google Drive közvetlen letöltési címén található.
+
+A maradék 4 dokumentumnál (ZTE) a közzétételi webhely nem engedi be az archívumot. Ezeknél a visszakövethetőség a közzétételi helyre és a lenyomatra épül, független harmadik fél példányára nem. A 8 lenyomat nélküli hivatkozáshoz nem készítettünk mentést; ezek **kevesebbet érnek** visszakövethetőség szempontjából.
 
 A lenyomat és a webarchívum két külön funkció: a lenyomat a **fájl azonosságát** igazolja, az archívum azt, hogy a fájl egy adott időpontban az adott címen **elérhető volt**.
 

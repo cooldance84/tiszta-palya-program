@@ -58,7 +58,7 @@ A szervezeti körök, bevételi besorolások és sportági időszakok eltérése
 
 Minden felhasznált forráshoz rögzítjük a közzétételi helyet, a letöltés napját és a SHA-256 lenyomatot, hogy a forrás azonossága **külső ellenőrzéssel is visszakövethető** legyen.
 
-**A nyilvános forrásjegyzék 65 dokumentumot tartalmaz**, ebből 57-hez tartozik megőrzött példány és ellenőrzött lenyomat. Független webarchív mentés az eredeti 23 forrásból 22-höz van; a későbbi 42-höz még nincs, ezek visszakövethetősége ma gyengébb.
+**A nyilvános forrásjegyzék 65 dokumentumot tartalmaz**, ebből 57-hez tartozik megőrzött példány és ellenőrzött lenyomat. Független, bájtra ellenőrzött webarchív példány 52-höz van (az eredeti 23 forrásból 22-höz, a későbbi 42-ből 30-hoz).
 
 - [Elsődleges forrásjegyzék és forrásintegritás](FORRASJEGYZEK.md) – 65 dokumentum
 
