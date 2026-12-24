@@ -6,6 +6,10 @@ A formátum a Keep a Changelog elveit követi. A projekt jelenleg előzetes, kon
 
 - A 0.9.3-as esettanulmány előkészítése, klubadatok gyűjtése és a szakmai visszajelzések feldolgozása.
 
+### 2026-12-24 – A közzétételi javaslat egyes szám első személyben
+
+- A [Közzétételi javaslat](KOZZETETELI_JAVASLAT.md) szövege többes szám helyett egyes szám első személyben szól, mert a kutatást egy szerző végzi. Tartalmi változás nincs.
+
 ### 2026-12-24 – Független archív példány a későbbi forrásokhoz
 
 - **30 új, ellenőrzött Internet Archive-mentés.** Az 57 lenyomattal rögzített forrásból 52-höz van bájtra azonos, független archív példány. A hiányzó 5 dokumentum közzétételi webhelyét az archívum nem tudja menteni. A [forrásjegyzék](FORRASJEGYZEK.md), a README és a [mátrix](ALLITAS_FORRAS_MATRIX.md) 36. és 50. sora ennek megfelelően frissült.

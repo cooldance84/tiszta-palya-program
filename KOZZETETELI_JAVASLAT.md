@@ -10,15 +10,15 @@
 
 **A magyar klubfutball pénzügyi közzétételi szabványa már létezik, kötelező és könyvvizsgált — csak két ponton nem jut el a nyilvánossághoz.** A javaslat ezt a két pontot zárja be, új adatgyűjtés és új klubteher nélkül.
 
-## Mit nem kérünk
+## Mit nem kérek
 
 Mielőtt a javaslatra térnénk, érdemes tisztázni, mi **nem** szerepel benne:
 
-- **nem** kérünk új adatot a kluboktól;
-- **nem** kérünk gyakoribb adatszolgáltatást;
-- **nem** javasolunk új sablont, mert a sablon megvan;
-- **nem** javasoljuk a licenceljárás belső iratainak nyilvánosságra hozatalát;
-- **nem** állítjuk, hogy bármelyik klub szabálytalanul járna el. A jelenlegi gyakorlat a szabályzattal összhangban van — épp ez a probléma.
+- **nem** kérek új adatot a kluboktól;
+- **nem** kérek gyakoribb adatszolgáltatást;
+- **nem** javaslok új sablont, mert a sablon megvan;
+- **nem** javaslom a licenceljárás belső iratainak nyilvánosságra hozatalát;
+- **nem** állítom, hogy bármelyik klub szabálytalanul járna el. A jelenlegi gyakorlat a szabályzattal összhangban van — épp ez a probléma.
 
 ---
 
@@ -40,7 +40,7 @@ A kötelezettség tehát nem hiányzik. A következő mondat viszont megnyit egy
 
 A kiegészítő információ tehát **elkészül és auditálásra kerül** (`F.01 (2) c)`), de a licencadóhoz megy, nem a nyilvánossághoz. A gyakorlatban ez a második mondat üríti ki az elsőt.
 
-**Amit a vizsgálatunk talált.** Tizenegy NB I-es klub közzétett beszámolóját dolgoztuk fel: **a jogcím szerinti bevételi bontás nagyjából a klubok felénél van meg**. A hiány nem a klub hajlandóságán múlik — egy klub teljes beszámolót, cash flow-t és üzleti jelentést is közzétesz, bevételi bontást mégsem; egy másik, jóval szűkszavúbb klub a 2. mellékletnek majdnem sorról sorra megfelelő bontást ad.
+**Amit a vizsgálatom talált.** Tizenegy NB I-es klub közzétett beszámolóját dolgoztam fel: **a jogcím szerinti bevételi bontás nagyjából a klubok felénél van meg**. A hiány nem a klub hajlandóságán múlik — egy klub teljes beszámolót, cash flow-t és üzleti jelentést is közzétesz, bevételi bontást mégsem; egy másik, jóval szűkszavúbb klub a 2. mellékletnek majdnem sorról sorra megfelelő bontást ad.
 
 ### Javaslat 1
 
@@ -58,15 +58,15 @@ A `24/B. § (4)` — a **jelentéstételi kötelezettség hatókörének meghat�
 
 > „Amennyiben egy licenckérelmező a 24/B. § (4) pontja alapján úgy határozta meg a jelentéstételi kötelezettség hatókörét, hogy abba a licenckérelmezőn kívül még legalább egy jogi személy is bekerült, akkor a licenckérelmező a jelentéstételbe bevont jogi személy(ek) egyedi beszámolóját **köteles a honlapján megjeleníteni**."
 
-**Ez kiváló szabály.** Pontosan azt oldja meg, amit a kutatásunk hiányként azonosított.
+**Ez kiváló szabály.** Pontosan azt oldja meg, amit a kutatásom hiányként azonosított.
 
 A `24/B. § (4)` típusbesorolása viszont: **UEFA/NB I és UEFA Női esetén „A" fokozat — NB I és NB II esetén „nem alkalmazandó".**
 
 Vagyis a szabály csak azokra a klubokra vonatkozik, amelyek **UEFA-licencet kérnek**. A többi NB I-es klubnál a beszámolási kör meghatározása nem követelmény, és így az `F.01 (1) b)` második bekezdése sem lép életbe.
 
-**Amit a vizsgálatunk talált.** Mind a tizenkét NB I-es klub átnézése után: **egyetlenegynél sem azonos a futballtársaság a klubbal.** Mindegyiknél van legalább egy további szereplő — tulajdonos egyesület, külön utánpótlás-társaság, marketingcég, alapítvány vagy csoportszintű anyavállalat. **Az utánpótlás szinte mindenhol külön jogi személyben van.**
+**Amit a vizsgálatom talált.** Mind a tizenkét NB I-es klub átnézése után: **egyetlenegynél sem azonos a futballtársaság a klubbal.** Mindegyiknél van legalább egy további szereplő — tulajdonos egyesület, külön utánpótlás-társaság, marketingcég, alapítvány vagy csoportszintű anyavállalat. **Az utánpótlás szinte mindenhol külön jogi személyben van.**
 
-Egyetlen klubnál tudtuk megmérni, mekkora a kimaradó rész — ott, ahol a klub önként közzéteszi a futballtársaság és az egyesület adatait egymás mellett, a közös ügyletek kiszűrésével. Nála a futballtársaság a klub teljes bevételének **a kisebbik felét teszi ki**.
+Egyetlen klubnál tudtam megmérni, mekkora a kimaradó rész — ott, ahol a klub önként közzéteszi a futballtársaság és az egyesület adatait egymás mellett, a közös ügyletek kiszűrésével. Nála a futballtársaság a klub teljes bevételének **a kisebbik felét teszi ki**.
 
 ### Javaslat 2
 
@@ -119,9 +119,9 @@ Minden felhasznált dokumentumhoz tartozik közzétételi hely és — ahol van 
 
 ## Korlátok
 
-**A szabályzatot nem jogi szakértőként olvastuk.** A hivatkozott pontok és a javasolt módosítások licencszakmai és jogi felülvizsgálatot igényelnek.
+**A szabályzatot nem jogi szakértőként olvastam.** A hivatkozott pontok és a javasolt módosítások licencszakmai és jogi felülvizsgálatot igényelnek.
 
-**A klubonkénti pénzügyi adatokat nem közöljük.** A kutatás nyers rekordjainak független szakmai felülvizsgálata nem történt meg; ezért itt arányok és szerkezeti megállapítások szerepelnek, konkrét klubszámok nem.
+**A klubonkénti pénzügyi adatokat nem közlöm.** A kutatás nyers rekordjainak független szakmai felülvizsgálata nem történt meg; ezért itt arányok és szerkezeti megállapítások szerepelnek, konkrét klubszámok nem.
 
 **A feldolgozás mélysége klubonként eltér.** A korábban vizsgált klubokról több év és több mutató van betöltve, a később hozzávettekről kevesebb. A fenti megállapítások a közzétételi gyakorlatra vonatkoznak, nem a klubok gazdálkodásának értékelésére.
 
